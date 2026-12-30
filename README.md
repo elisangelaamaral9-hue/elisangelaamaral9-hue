@@ -1,17 +1,18 @@
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7057ff,100:351575&height=250&section=header&text=Elisângela%20Amaral&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20AI%20%26%20Technology&descAlignY=60&descAlign=50" width="100%"/>
-</div>
 
-<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=7057FF&height=250&section=header&text=Elis%C3%A2ngela%20Amaral&fontSize=60&fontColor=ffffff&fontAlignY=35&animation=fadeIn" alt="Elisângela Amaral"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=9678FF&center=true&vCenter=true&width=650&lines=Desenvolvedora+de+Software;Criadora+do+Sales+AI;Inteligência+Artificial+e+Automação;Transformando+ideias+em+soluções+reais" />
+  <h2>Software Developer | Creator of Sales AI</h2>
 
-  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9678FF&center=true&vCenter=true&width=600&lines=Backend+Developer;Artificial+Intelligence;Automation+and+Technology;Creator+of+Sales+AI" alt="Typing SVG"/>
+
+  <br><br>
 
   <a href="https://agentesales.com">
     <img src="https://img.shields.io/badge/Conheça_o_Sales_AI-7057FF?style=for-the-badge&logo=rocket&logoColor=white"/>
   </a>
+
   <a href="https://www.linkedin.com/in/elisangela-amaral/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -21,6 +22,8 @@
   <img src="https://komarev.com/ghpvc/?username=elisangelaamaral9-hue&color=7057ff&style=flat-square&label=Visitantes"/>
 
 </div>
+
+---
 
 ---
 
