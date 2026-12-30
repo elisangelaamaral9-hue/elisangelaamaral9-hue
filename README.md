@@ -41,37 +41,136 @@ Atualmente, dedico meus conhecimentos ao desenvolvimento do **Sales AI**, meu pr
 
 ---
 
-## 🚀 Meu principal projeto — Sales AI
+
+## 🚀 Projeto em destaque — Sales AI
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/SALES_AI-Inteligência_Artificial-7057FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Produto-Próprio-22C55E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SALES_AI-7057FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Produto_Próprio-22C55E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-7057FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Full_Stack-181717?style=for-the-badge"/>
 
-  <h3>Inteligência artificial aplicada a vendas</h3>
+  <h3>Inteligência artificial aplicada à performance comercial</h3>
 
-  <a href="https://agentesales.com">
-    <img src="https://img.shields.io/badge/🌐_Acesse-agentesales.com-7057FF?style=for-the-badge"/>
+  <p>Tecnologia, automação e inteligência artificial a serviço das vendas.</p>
+
+  <a href="https://agentesales.com/">
+    <img src="https://img.shields.io/badge/Acesse-agentesales.com-7057FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 
 </div>
 
-O **Sales AI** é um produto tecnológico que nasce da união entre experiência comercial, desenvolvimento de software e inteligência artificial.
+### 🎯 Sobre o produto
 
-Sua proposta é transformar processos comerciais por meio da tecnologia, contribuindo para uma operação mais inteligente, organizada e eficiente.
+O **Sales AI** é um produto tecnológico próprio, desenvolvido a partir da união entre minha experiência comercial, desenvolvimento de software e inteligência artificial.
 
-### 🎯 Pilares do projeto
+Sua proposta é aplicar inteligência artificial e automação aos processos comerciais, contribuindo para operações mais inteligentes, eficientes e estratégicas.
 
-- 🤖 Inteligência artificial aplicada ao contexto comercial.
-- ⚡ Automação de processos.
-- 📊 Organização e gestão comercial.
-- 💻 Desenvolvimento de soluções próprias.
-- 🔐 Segurança e confiabilidade.
-- 📈 Evolução contínua do produto.
+O projeto nasceu de uma necessidade real de mercado e representa minha atuação na construção de soluções digitais com propósito, inovação e visão de negócio.
 
-Mais do que um projeto de portfólio, o Sales AI representa minha jornada na construção de um produto digital voltado a necessidades reais do mercado.
+Mais do que um projeto de portfólio, o Sales AI representa minha jornada como desenvolvedora e criadora de produtos tecnológicos.
 
-**Site oficial:** [agentesales.com](https://agentesales.com/)
+### 🛠️ Stack tecnológica
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,docker,linux&theme=dark"/>
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/VPS-7057FF?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-181717?style=for-the-badge"/>
+
+</div>
+
+| Camada | Tecnologia | Aplicação no projeto |
+|---|---|---|
+| Back-end | 🐍 Python | Lógica e processamento da aplicação |
+| Front-end | 🟨 JavaScript | Comportamento e interatividade |
+| Front-end | 🌐 HTML5 | Estrutura das interfaces |
+| Front-end | 🎨 CSS3 | Estilização e identidade visual |
+| Infraestrutura | 🐳 Docker | Conteinerização da aplicação |
+| Infraestrutura | 🐧 Linux | Ambiente de execução do sistema |
+| Hospedagem | ☁️ VPS | Hospedagem e disponibilização da aplicação |
+
+### ⚙️ Desenvolvimento e infraestrutura
+
+Minha atuação no Sales AI abrange diferentes etapas do ciclo de desenvolvimento de software, conectando programação, infraestrutura e visão de produto.
+
+- Desenvolvimento Full Stack.
+- Construção de interfaces web.
+- Implementação de lógica de negócio.
+- Inteligência artificial aplicada ao contexto comercial.
+- Conteinerização com Docker.
+- Configuração de ambiente Linux.
+- Hospedagem em servidor VPS.
+- Deploy da aplicação.
+- Evolução contínua do produto.
+
+Essa experiência contribui para ampliar meus conhecimentos sobre desenvolvimento de software, infraestrutura e ambientes de produção.
+
+### 🤖 Desenvolvimento assistido por Inteligência Artificial
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Copilot-7057FF?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+
+</div>
+
+O desenvolvimento do Sales AI contou com o apoio de ferramentas de inteligência artificial, adotando uma abordagem de **AI-Assisted Development**.
+
+Nas etapas iniciais do projeto, utilizei o GitHub Copilot e o OpenAI Codex como ferramentas de apoio ao desenvolvimento.
+
+Ao longo da evolução do produto, o OpenAI Codex tornou-se minha principal ferramenta de desenvolvimento assistido por IA, acompanhando o processo até a finalização do projeto.
+
+| Ferramenta | Participação no desenvolvimento |
+|---|---|
+| GitHub Copilot | Apoio nas etapas iniciais do projeto |
+| OpenAI Codex | Apoio no desenvolvimento, evolução e finalização do produto |
+
+A utilização dessas ferramentas representa minha adaptação às novas formas de desenvolvimento de software, combinando inteligência artificial, aprendizado técnico, resolução de problemas e visão estratégica de produto.
+
+### 🧠 Competências aplicadas
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/Full_Stack_Development-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AI_Assisted_Development-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Automation-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Infrastructure-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/DevOps_Fundamentals-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Product_Development-7057FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-7057FF?style=flat-square"/>
+
+</div>
+
+### 🌐 Conheça o Sales AI
+
+<div align="center">
+
+  <h3>Sales AI — Tecnologia com propósito.</h3>
+
+  <a href="https://agentesales.com/">
+    <img src="https://img.shields.io/badge/Conheça_o_Sales_AI-7057FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+
+  <p><strong>Site oficial:</strong> <a href="https://agentesales.com/">agentesales.com</a></p>
+
+  <br>
+
+  <i>Transformando experiência comercial em inovação tecnológica.</i>
+
+</div>
+
+---
+
+> O Sales AI representa a união entre minha experiência profissional, minha formação em tecnologia e minha capacidade de transformar uma necessidade real de mercado em um produto digital.
+
+---
+
 
 ---
 
