@@ -71,7 +71,7 @@ Sua proposta é transformar processos comerciais por meio da tecnologia, contrib
 
 Mais do que um projeto de portfólio, o Sales AI representa minha jornada na construção de um produto digital voltado a necessidades reais do mercado.
 
-**Website oficial:** [agentesales.com](https://agentesales.com)
+**Site oficial:** [agentesales.com](https://agentesales.com/)
 
 ---
 
